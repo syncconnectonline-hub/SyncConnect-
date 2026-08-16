@@ -308,7 +308,7 @@ export function DashboardShell({ children, role }: DashboardShellProps) {
       <div className="min-h-screen flex items-center justify-center bg-[#0a0a0f]">
         <div className="flex flex-col items-center gap-4">
           <div className="h-10 w-10 border-4 border-slate-800 border-t-primary rounded-full animate-spin" />
-          <p className="text-[10px] font-black uppercase tracking-widest text-slate-500">Iniciando Protocolos...</p>
+          <p className="text-[10px] font-black uppercase tracking-widest text-slate-500">Cargando perfil...</p>
         </div>
       </div>
     )
@@ -470,7 +470,7 @@ export function DashboardShell({ children, role }: DashboardShellProps) {
                   )}
                 </div>
                 <div className="hidden md:block">
-                  <p className="text-[8px] font-black uppercase text-white/30 leading-none mb-1">Hola, {profile?.firstName || user?.displayName?.split(' ')[0] || 'Socio'}</p>
+                  <p className="text-[8px] font-black uppercase text-white/30 leading-none mb-1">Hola, {profile?.firstName || user?.displayName?.split(' ')[0] || 'Usuario'}</p>
                   <p className="text-[10px] font-black uppercase text-white tracking-widest flex items-center gap-1">
                     {isPro ? '👑 PRO VIP' : '✨ GRATIS'} <ChevronDown className="h-3 w-3 opacity-30" />
                   </p>

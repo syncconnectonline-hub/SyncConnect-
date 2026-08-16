@@ -140,7 +140,7 @@ export default function AffiliateDashboard() {
 
               <div className="space-y-2 z-10">
                 <h3 className="text-lg font-black text-white uppercase tracking-tight">
-                  {profile?.firstName ? `${profile.firstName} ${profile.lastName || ''}` : user?.displayName || 'Socio Afiliado'}
+                  {profile?.firstName ? `${profile.firstName} ${profile.lastName || ''}` : user?.displayName || 'Mi Perfil'}
                 </h3>
                 <div className="flex items-center justify-center gap-2">
                   {profile?.membershipTier === 'Pro Member' || profile?.membershipTier === 'VIP Member' ? (
